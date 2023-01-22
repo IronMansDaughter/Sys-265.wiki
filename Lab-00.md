@@ -1,6 +1,6 @@
 In Lab 00 we rebuilt our entire environment set up. 
 
-`Notes on Environment Configuration`
+********`Notes on Environment Configuration`********
 
 - 
 
@@ -8,7 +8,7 @@ In Lab 00 we rebuilt our entire environment set up.
 
 -
 
-`3 Terms/Topics `
+********`3 Terms/Topics `********
 
 1.
 
