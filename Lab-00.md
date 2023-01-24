@@ -27,6 +27,7 @@ In Lab 00 we rebuilt our entire environment set up.
 <img width="694" alt="Screenshot 2023-01-23 at 1 09 19 PM" src="https://user-images.githubusercontent.com/90567442/214116708-42a92cca-2aad-41d9-955d-d901464b3cfa.png">
 
 
+
 ********`3 Terms/Topics `********
 
 1. sconfig - sconfig is the primary way to configure and manage common aspects of the Windows Server operating system, like Network configuration, Active Directory domain membership, and update."
@@ -35,3 +36,7 @@ In Lab 00 we rebuilt our entire environment set up.
 
 3. pfSense - "pfSense is a firewall/router computer software distribution based on FreeBSD. The open source pfSense Community Edition and pfSense Plus is installed on a physical computer or a virtual machine to make a dedicated firewall/router for a network."
 
+
+`Current Environment Layout`
+
+<img width="1129" alt="Screenshot 2023-01-23 at 9 13 48 PM" src="https://user-images.githubusercontent.com/90567442/214199016-2ce04532-33a8-4cd1-91ef-08615939b250.png">
