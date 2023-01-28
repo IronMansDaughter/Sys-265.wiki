@@ -44,6 +44,7 @@
 `Step 7:`
 
 <img width="540" alt="Screenshot 2023-01-28 at 1 21 47 AM" src="https://user-images.githubusercontent.com/90567442/215250389-7c66b4ea-8938-4658-a9fa-556b9c117433.png">
+
     - Use the tcpdump to make a connect between nmon and web01 - while web01 is listening go to your nmon box located on your management box and then input the last query to web01 - "snmpwalk -Os -c SYS265 web01-janelle system" - then go back to the web01 box in order to see the results from the tcpdump.
 
 <img width="536" alt="Screenshot 2023-01-28 at 1 22 19 AM" src="https://user-images.githubusercontent.com/90567442/215250498-be6e75f2-d382-4f51-9547-882ad7dff57c.png">
