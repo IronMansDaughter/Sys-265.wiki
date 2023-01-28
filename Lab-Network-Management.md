@@ -61,6 +61,6 @@ systemctl start snmpd
 
 systemctl restart snmpd
 
-`Current Environment Setup`
+`Current Environment Layout`
 
 <img width="1135" alt="Screenshot 2023-01-28 at 1 44 01 AM" src="https://user-images.githubusercontent.com/90567442/215251247-4ce7b02f-05d7-46a1-8029-e7d6e1407166.png">
