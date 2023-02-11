@@ -22,7 +22,7 @@ Link to reference article: https://www.serverlab.ca/tutorials/linux/administrati
 ![image](https://user-images.githubusercontent.com/90567442/218280455-0747284a-8d9e-4ab9-b750-1a1f28c39128.png)
 ![image](https://user-images.githubusercontent.com/90567442/218280475-7e3dc3eb-bca2-4c80-bc6c-78fae6b6f139.png)
 
-# The differences that I noticed were that if your are already logged in the user that you want to give these privileges to, then you don't need to specify your username, just literally type username. Also on Centos07 there are few lines to type then on Ubuntu.
+_The differences that I noticed were that if your are already logged in the user that you want to give these privileges to, then you don't need to specify your username, just literally type username. Also on Centos07 there are few lines to type then on Ubuntu._
 
 `Frequently used docker commands `
 
