@@ -6,7 +6,7 @@ Reflection: The lab went well, no huge issues. One tiny issues with indenting wh
 
 ![image](https://user-images.githubusercontent.com/90567442/218280256-bfb9d752-23af-429e-8eaa-4be8af502507.png)
 
-- under the ens160: section input your box's ip address in the same format as the image above. Also don't forget to put your gateway in too!
+- Under the ens160: section input your box's ip address in the same format as the image above. Also don't forget to put your gateway in too!
 
 - Remember to set dhcp6 to false.
 
@@ -24,7 +24,7 @@ Link to reference article: https://www.serverlab.ca/tutorials/linux/administrati
 
 _The differences that I noticed were that if your are already logged in the user that you want to give these privileges to, then you don't need to specify your username, just literally type username. Also on Centos07 there are few lines to type then on Ubuntu._
 
-# Frequently used docker commands `
+# Frequently used docker commands 
 
 - Docker version: tells you the version you're using
 
