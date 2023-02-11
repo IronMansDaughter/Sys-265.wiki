@@ -1,6 +1,6 @@
 Reflection: The lab went well, no huge issues. One tiny issues with indenting when I created the compose.yaml file.  
 
-'#Configure networking and netplan on your ubuntu system`
+# Configure networking and netplan on your ubuntu system
 
 - To access the netplan file in order to set static ip go to CLI: sudo vi /etc/netplan/00-installer-config.yaml
 
