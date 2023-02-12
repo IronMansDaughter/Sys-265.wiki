@@ -4,7 +4,7 @@ In this docker project we will learn how to pull an image for the application, g
 Ghost is an online blogging service that allows individuals from all around the world to post what's on there minds and connect with others. 
 
 
-#Set Up
+# Set Up
 - Make sure your docker environment is happy before continuing.
 
 - Open PowerShell and log in
