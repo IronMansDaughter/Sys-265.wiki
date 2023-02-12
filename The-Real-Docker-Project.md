@@ -11,19 +11,19 @@ Ghost is an online blogging service that allows individuals from all around the 
 
 - Sudo up:
 
-     sudo -i  <enter your password>
+      sudo -i  <enter your password>
 
 - Next you need to ask docker to pull the image:
 
-     docker pull ghost
+      docker pull ghost
 
 - Next you need to allow port 8080 through your ubuntu firewall since that is what this application uses:
 
-      sudo ufw allow 8000/tcp
-
+       sudo ufw allow 8000/tcp
+ 
 - After the image is pulled successfully, you need to create a vim file called compose.yml:
 
-     vi compose.yml
+      vi compose.yml
 
 - Inside that new file you need to copy over the preexisting data(see image below)
 
