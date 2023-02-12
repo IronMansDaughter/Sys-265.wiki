@@ -21,12 +21,27 @@ Ghost is an online blogging service that allows individuals from all around the 
 
       sudo ufw allow 8000/tcp
 
-After the image is pulled successfully, next you need to ask docker to run the container with the prebuilt image:
+- After the image is pulled successfully, you need to create a vim file called compose.yml:
 
-docker run -it --rm -p 8000:80 --name aspnetcore_sample mcr.microsoft.com/dotnet/samples:aspnetapp
-The application should now be up and running and in order to access your web application just go to you browser and go to the address:
+     vi compose.yml
 
-http://local.host:8000
-In order to stop the web application all your need to do is go back to your PowerShell and ctrl c out of it and it was automatically stop because we asked docker earlier to remove(rm) it when we stopped it.
+- Inside that new file you need to copy over the preexisting data(see image below)
 
-Link to Reference: https://hub.docker.com/_/microsoft-dotnet-samples
+![image](https://user-images.githubusercontent.com/90567442/218343765-ec62e62a-65b5-4763-882d-4df872710d27.png)
+
+- Now that you've made the file and changed the sql password you can write and quit the file. 
+
+- Next you need to tell to docker to compose the file.
+
+      docker-compose up
+
+- Once docker-compose has ran and everything is up and running you need to go to your browser and locate the website:
+
+     http://local.host:8080     - Ex. http://docker01-janelle:8080
+
+![image](https://user-images.githubusercontent.com/90567442/218343957-5d1ed62f-bd0b-40ce-9e81-4da1c6c84a37.png)
+
+- Now that you are on there site you would usually be able to use it, however they are rebuilding their site currently and it will be back up and running shortly. 
+
+
+Link to Reference: https://hub.docker.com/_/ghost
