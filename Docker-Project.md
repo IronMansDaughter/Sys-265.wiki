@@ -9,3 +9,5 @@ In this docker project we will learn how to pull an image for the application, a
 - Make sure your docker environment is happy before continuing.
 
 - 
+
+Link to Reference: https://hub.docker.com/_/microsoft-dotnet-samples
