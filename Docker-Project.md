@@ -12,7 +12,7 @@ In this docker project we will learn how to pull an image for the application, a
 
 - Sudo up:
 
-    sudo -i  <enter your password>
+     sudo -i  <enter your password>
 
 - Next you need to ask docker to pull the image:  
 
