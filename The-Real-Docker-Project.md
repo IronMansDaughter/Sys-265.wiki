@@ -19,7 +19,7 @@ Ghost is an online blogging service that allows individuals from all around the 
 
 - Next you need to allow port 8080 through your ubuntu firewall since that is what this application uses:
 
-       sudo ufw allow 8000/tcp
+       sudo ufw allow 8080/tcp
  
 - After the image is pulled successfully, you need to create a vim file called compose.yml:
 
