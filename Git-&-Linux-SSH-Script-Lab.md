@@ -30,4 +30,7 @@
 
 - In order to write the script that creates a new user and allows them to ssh in from web to docker with out entering a password, check out my repo > https://github.com/IronMansDaughter/Sys-265/blob/master/SYS265/linux/centos7/secure-ssh.sh
 
+- Also remember to git pull on your boxes in order to keep things up to date with each other.
 
+Link to the class lab for future reference: 
+https://docs.google.com/document/d/176E9qV5ATZUmTuecYhRnYv5pcclOCEr5azYrKEeFr98/edit#
