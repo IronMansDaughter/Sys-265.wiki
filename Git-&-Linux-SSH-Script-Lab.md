@@ -28,6 +28,6 @@
 
 # Create New User Script
 
-- In order to write the script that creates a new user and allows them to ssh in from web to docker with out entering a password, check out my repo > https://github.com/IronMansDaughter/Sys-265/SYS265/linux/centos7/secure-ssh.sh
+- In order to write the script that creates a new user and allows them to ssh in from web to docker with out entering a password, check out my repo > https://github.com/IronMansDaughter/Sys-265/SYS265/linux/centos7
 
 
