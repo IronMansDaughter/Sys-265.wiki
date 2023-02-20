@@ -10,4 +10,20 @@
 
 - Once cloned, you now have an empty repo > the four commands to make your file and directory changes actually appear into your github interface are > `git add .` > sometimes `git status` > `git commit -m "input whatever comment you want here"` > `git push` > you should now see these changes in your github
 
-Make sure you spend some time on reviewing/explaining what you did with git, ssh and keys. We are raising the bar on tech journal entries.  They should actually be useful, accessible and well formatted.
+- Also remember to make directories > mkdir new directory > and then make sure you are inside the correct directory > always ls out your files and directories that you are currently in to see where to do.
+
+- You can make files by using echo > Ex. echo "blah - this is what appears in the file you're about to create" >> NEWFILE (This is what the file is going to be called.) > Once you create a file using this method remember to use the git commands above to push the changes onto you github
+
+- An extra tip is that if you need to install git on management then go to "git-scm.com/download/win" and download the win64 bit version and then once installed with the default settings, you can then open it just like a regular app and cd desktop/ > now on your desktop you can clone your repo just the same as above. 
+
+- To install git on web server  > yum install git > git --version > to check you installed the correct version of git 
+
+- To create a public and private key pair, just follow the screenshot below
+
+![image](https://user-images.githubusercontent.com/90567442/220148029-0c8d49e3-6629-418e-849e-c81459897082.png)
+
+- After do that just add, commit and push it so then your public key appears on your github repo interface. 
+
+- In order to write the script that creates a new user and allows them to ssh in from web to docker with out entering a password, check out my repo > Sys-265/SYS265/linux/ centos7/secure-ssh.sh
+
+
