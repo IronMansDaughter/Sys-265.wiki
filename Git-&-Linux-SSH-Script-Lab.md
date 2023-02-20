@@ -18,12 +18,16 @@
 
 - To install git on web server  > yum install git > git --version > to check you installed the correct version of git 
 
+# Create Key Pair
+
 - To create a public and private key pair, just follow the screenshot below
 
 ![image](https://user-images.githubusercontent.com/90567442/220148029-0c8d49e3-6629-418e-849e-c81459897082.png)
 
 - After do that just add, commit and push it so then your public key appears on your github repo interface. 
 
-- In order to write the script that creates a new user and allows them to ssh in from web to docker with out entering a password, check out my repo > Sys-265/SYS265/linux/ centos7/secure-ssh.sh
+# Create New User Script
+
+- In order to write the script that creates a new user and allows them to ssh in from web to docker with out entering a password, check out my repo > https://github.com/Sys-265/SYS265/linux/ centos7/secure-ssh.sh
 
 
