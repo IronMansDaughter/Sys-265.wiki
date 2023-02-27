@@ -1,11 +1,18 @@
 Reflection:
 
+# Configuring Environment
+
 `Setting Up Deployer:`
+
+ - Make Sudo user ->
 
 `Setting Up Ansible 1:`
 
+ - Make Sudo user ->
+
 `Setting Up Ansible 2:`
 
+ - Make Sudo user -> 
 
 # Installing Ansible 
 
