@@ -1,5 +1,4 @@
-### SeaweedFS  [image](https://user-images.githubusercontent.com/90567442/226212714-bf447c9c-15d6-429b-862e-6aac0b173870.png)
-
+![image](https://user-images.githubusercontent.com/90567442/226212911-9cc9111a-0f67-4be1-b38d-30facf04b8e1.png)
 
 ## ******Networking******                                                                                           
 
