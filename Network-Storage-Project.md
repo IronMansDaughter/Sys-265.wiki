@@ -38,6 +38,9 @@ DNS              -  10.0.5.5
 
 - Edit the file located at /etc/netplan/00-installer-config.yaml to read the following:
 
+![image](https://user-images.githubusercontent.com/90567442/226212691-9b197c9c-509e-4e86-adee-b5d083c60759.png)
+
+
 `Run the following commands to restart the network services:`
 
 - Systemctl restart systemd-networkd
