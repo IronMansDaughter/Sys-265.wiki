@@ -20,17 +20,17 @@ DNS              -  10.0.5.5
 
 - “useradd” - whatever name your want your user to be called
 
-- <enter>
+- enter
 
 - “passwd” - whatever you named your user above
 
-- <enter>
+- enter
 
 - Type your new password 
 
 - “usermod -aG wheel” - your user’s name
 
-- <enter>
+- enter
 
 - Then sign out and back in with your new sudo user
 
@@ -66,7 +66,7 @@ DNS              -  10.0.5.5
 
 - Open nmtui - type “nmtui”
 
-- <enter>
+- enter
 
 - Navigate to the network configuration section
 
