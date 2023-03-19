@@ -42,6 +42,9 @@ DNS              -  10.0.5.5
 
 Example Image:
 
+![image](https://user-images.githubusercontent.com/90567442/226213646-ba0f30f1-113e-4389-99bb-f1a197bc1788.png)
+
+`Continuing on with nmtui`
 
 - Edit the file located at /etc/netplan/00-installer-config.yaml to read the following:
 
