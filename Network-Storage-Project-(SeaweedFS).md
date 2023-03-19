@@ -38,6 +38,11 @@ DNS              -  10.0.5.5
 
 ## ******Installing Network Manager Service (nmtui)******
 
+- Instead of setting everything up through nmtui, you could also find the /etc/netplan/00-installer-config.yaml file and then change you setting accordingly.
+
+Example Image:
+
+
 - Edit the file located at /etc/netplan/00-installer-config.yaml to read the following:
 
 ![image](https://user-images.githubusercontent.com/90567442/226212691-9b197c9c-509e-4e86-adee-b5d083c60759.png)
