@@ -1,4 +1,4 @@
-![image](https://user-images.githubusercontent.com/90567442/226212911-9cc9111a-0f67-4be1-b38d-30facf04b8e1.png)
+![image](https://user-images.githubusercontent.com/90567442/226213210-00510ff5-27fe-46f8-be38-a3dfaf9c503e.png)
 
 ## ******Networking Info******                                                                                           
 
