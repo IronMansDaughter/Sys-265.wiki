@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/90567442/226212911-9cc9111a-0f67-4be1-b38d-30facf04b8e1.png)
 
-## ******Networking******                                                                                           
+## ******Networking Info******                                                                                           
 
 Ubuntu Box1 - 10.0.5.17/24
 
