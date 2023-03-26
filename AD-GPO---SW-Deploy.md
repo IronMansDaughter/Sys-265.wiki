@@ -7,7 +7,10 @@ Example:
 
 # Deleting an OU via powershell
 
-Command = 
+Command = Remove-ADOrganizationalUnit -Identity "OU=Test OU,DC=janelle,DC=local" -Recursive
+
+Example:
+![image](https://user-images.githubusercontent.com/90567442/227803103-7a523d84-8a5e-4140-875d-8e8a4df6669b.png)
 
 # Moving Items to a new OU
 
