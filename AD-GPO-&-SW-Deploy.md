@@ -16,7 +16,7 @@ Example:
 
 `Gui` 
 
-In order to move objects like users, computers, etc, all you need to do is navigate yourself to the active directory users and computers and then right click on the object you wish to move. Then select the option move and then finally choose where you need that object to move; different options could be a folders, an OUs, etc. 
+In order to move objects like users, computers, etc, all you need to do is navigate yourself to the active directory users and computers and then right click on the object you wish to move. Then select the option move and then finally choose where you need that object to move; different options could be a folders, OUs, etc. 
 
 ![image](https://user-images.githubusercontent.com/90567442/227977652-0248807e-596d-4a82-a378-a2540be45b4d.png)
 
